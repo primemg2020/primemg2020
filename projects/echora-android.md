@@ -26,7 +26,7 @@ Only use voices that are yours or that you have permission to use. Don't use it 
 
 ## Credits
 
-Made by **PMG** with Kotlin and Jetpack Compose. It builds on:
+Built by **PMG** with **ChatGPT**, using Kotlin and Jetpack Compose. It builds on:
 
 - RVC, HuBERT and ONNX Runtime for the AI voices
 - FCPE for pitch tracking, taught from RMVPE

@@ -22,7 +22,7 @@ An offline switch turns off every feature that uses the internet.
 
 ## Credits
 
-Made by **PMG**. It builds on:
+Built by **PMG** with **ChatGPT**. It builds on:
 
 - CLIP for photo search, U²-Net for background removal, and Qwen3 for the optional assistant
 - PyTorch, Transformers, ONNX Runtime, OpenVINO and llama.cpp
