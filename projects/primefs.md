@@ -13,10 +13,31 @@ Optimus lives in the corner of PrimeFS. Tell him what you need and he finds, sel
 ![Asking Optimus for photos over a certain size](../assets/primefs/optimus-chat.png)
 
 - **Works right away** with built-in commands, such as "show photos bigger than 5 MB", "find duplicates", "storage" and "undo".
-- **Understands more with an optional AI model** (Qwen3, in three sizes) that runs on your PC. Then you can ask for "files over 2 GB from this month", or give him a job with several steps.
+- **Understands more with Qwen3,** an optional AI model that runs on your PC. See below.
 - **Opens folders and pages** in PrimeFS when you ask.
 
-He also reacts to what's going on. He's happy when a task finishes, sad when one fails, and falls asleep when nothing happens for a while. Pet him, tickle him or shake him and see.
+### Qwen3, his optional AI brain
+
+Without a model, Optimus understands a set of built-in commands. Add [Qwen3](https://huggingface.co/Qwen), an open AI model, and you can ask in your own words:
+
+- "files over 2 GB from this month"
+- "any big videos in my downloads?" He opens Downloads, then shows the big videos.
+- "only PNG files"
+
+| Model | Download | Good for |
+|---|---|---|
+| **Qwen3 4B** | about 2.5 GB | Fast. A good choice for most PCs |
+| **Qwen3 8B** | about 5 GB | Better answers. Best with 8 GB of graphics memory |
+| **Qwen3 14B** | about 9 GB | Best answers, but slower |
+
+- **Runs on your PC.** Once it's downloaded, it works offline.
+- **Uses your graphics card if it can,** or the processor if not.
+- **Not included in PrimeFS.** You download the size you want in Settings. The first one also downloads the engine that runs it, about 0.7 GB.
+- **Easy to switch off.** Say "off" in the chat to free its memory. The built-in commands keep working.
+
+### His personality
+
+He reacts to what's going on. He's happy when a task finishes, sad when one fails, and falls asleep when nothing happens for a while. Pet him, tickle him or shake him and see.
 
 ![Ten of Optimus's faces: hello, laughing, loved, thinking, cool, asleep, crying, dizzy, grumpy and wink](../assets/primefs/optimus-faces.png)
 
