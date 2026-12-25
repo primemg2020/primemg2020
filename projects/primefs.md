@@ -6,17 +6,58 @@ A file organizer for Windows with AI search that runs on your PC. You review eve
 
 ![Browsing a folder in PrimeFS](../assets/primefs/screenshot.png)
 
+## Optimus, the assistant
+
+Optimus lives in the corner of PrimeFS. Tell him what you need and he finds, selects, sorts and organizes files. Before anything is moved or deleted, you review it.
+
+![Asking Optimus for photos over a certain size](../assets/primefs/optimus-chat.png)
+
+- **Works right away** with built-in commands, such as "show photos bigger than 5 MB", "find duplicates", "storage" and "undo".
+- **Understands more with an optional AI model** (Qwen3, in three sizes) that runs on your PC. Then you can ask for "files over 2 GB from this month", or give him a job with several steps.
+- **Opens folders and pages** in PrimeFS when you ask.
+
+He also reacts to what's going on. He's happy when a task finishes, sad when one fails, and falls asleep when nothing happens for a while. Pet him, tickle him or shake him and see.
+
+![Ten of Optimus's faces: hello, laughing, loved, thinking, cool, asleep, crying, dizzy, grumpy and wink](../assets/primefs/optimus-faces.png)
+
+Drop him in the bin and he cries, then peeks out now and then. Press Alt+O and he drives back in as a truck and transforms. There's also a 15-second mini game, Catch Optimus. You can hide him or turn him off in Settings.
+
+![Optimus drives in as a truck and transforms](../assets/primefs/optimus-arrives.png)
+
 ## What it does
 
-- **Find photos by describing them,** and search the text inside documents, including scans.
-- **Ask in plain words,** such as "files over 2 GB from this month" or "show blue photos".
-- **Organize:** rules that sort new files while PrimeFS is open, bulk rename, and copy or move with undo.
-- **Free up space:** duplicates, look-alike and blurry photos, junk files, caches and a map of what fills each drive.
-- **Photos:** group by person, remove backgrounds, and find private photos you may want to lock away.
-- **Lock files** with a password (AES-256).
-- **Drives and apps:** drive health, speed test, startup programs and uninstalling.
-- **Virus scans** using Microsoft Defender.
-- **Music tags:** look up song details online, only after you approve.
+**Find**
+- **AI Gallery:** describe a photo to find it, or find photos similar to one you pick.
+- **Documents:** search the text inside PDF and Office files, including scans.
+- **People:** group photos by person.
+
+**Organize**
+- **Auto-Organize:** your own rules sort new files while PrimeFS is open.
+- **Bulk Rename:** rename many files and see every new name first.
+- **Collect Files and Folder Merger:** bring files from similar folders together.
+- **History:** every copy, move and rename is saved, and can be undone while the files are still there.
+
+**Clean up**
+- **Duplicates:** finds identical files, even with different names.
+- **Photo Cleanup:** look-alikes, blurry photos and screenshots.
+- **Free Up Space and Cleaner:** a map of what fills each drive, junk files and app caches.
+- **Large Files and Empty Folders:** quick lists of both.
+
+| Duplicates | Photo Cleanup |
+|---|---|
+| ![Duplicate photos grouped together](../assets/primefs/duplicates.png) | ![Look-alike photos side by side](../assets/primefs/photo-cleanup.png) |
+
+**Protect**
+- **Locked Files:** encrypt files with a password (AES-256).
+- **Private Photos:** find photos you may want to lock away.
+- **File Shredder:** erase files so they can't be restored.
+- **Virus Scan:** uses Microsoft Defender.
+- **Backup Check:** shows what's missing or different in a backup folder.
+
+**More**
+- **BG Remover:** cut the background out of pictures.
+- **Drives and Apps:** drive health, speed test, startup programs and uninstalling.
+- **Music:** look up song details online, only after you approve.
 
 An offline switch turns off every feature that uses the internet.
 
