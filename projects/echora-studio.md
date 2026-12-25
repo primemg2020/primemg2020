@@ -21,7 +21,7 @@ Only use voices that are yours or that you have permission to use. Don't use it 
 
 ## Credits
 
-Built by **PMG** with **ChatGPT**. It builds on:
+Built by **PMG** with **ChatGPT** and **Claude**. It builds on:
 
 - [Applio](https://github.com/IAHispano/Applio), RVC and infer-rvc-python for voice conversion and training
 - PyTorch, FastAPI, pywebview, sounddevice and ONNX Runtime

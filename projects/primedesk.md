@@ -22,6 +22,6 @@ PrimeDesk puts your desktop icons into neat groups and adds a dock. Your files s
 
 ## Credits
 
-Built by **PMG** with **ChatGPT**, using C#, .NET 10 and WPF. The installer is made with Inno Setup.
+Built by **PMG** with **ChatGPT** and **Claude**, using C#, .NET 10 and WPF. The installer is made with Inno Setup.
 
 The source code is private.

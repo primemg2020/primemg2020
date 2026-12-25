@@ -34,7 +34,7 @@ Some models and tools are experimental.
 
 ## Credits
 
-Built by **PMG** with **ChatGPT**. It builds on:
+Built by **PMG** with **ChatGPT** and **Claude**. It builds on:
 
 - [ComfyUI](https://github.com/comfyanonymous/ComfyUI) as the image engine
 - Gradio for the interface, and Pinokio for one-click launching

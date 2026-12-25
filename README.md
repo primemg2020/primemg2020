@@ -12,6 +12,6 @@ Motion graphics, apps for Windows and Android, and local AI tools.
 | <img src="assets/echora.svg" width="56" alt=""> | **[Echora Studio](projects/echora-studio.md)**<br>A live voice changer for gamers, for game chat, Discord and streams. |
 | <img src="assets/echora-android.svg" width="56" alt=""> | **[Echora for Android](projects/echora-android.md)**<br>Voice messages in a new voice, for your gaming squad. |
 
-Built by **PMG** with **ChatGPT**.
+Built by **PMG** with **ChatGPT** and **Claude**.
 
 Open a project to see pictures and features. The source code is private.
