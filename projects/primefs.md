@@ -53,7 +53,7 @@ Drop him in the bin and he cries, then peeks out now and then. Press Alt+O and h
 - **People:** group photos by person.
 
 **Organize**
-- **Auto-Organize:** your own rules sort new files while PrimeFS is open.
+- **Auto-Organize:** your own rules sort new files while PrimeFS is open. It can also suggest rules based on the files in a folder, such as screenshots, invoices or PDFs.
 - **Bulk Rename:** rename many files and see every new name first.
 - **Collect Files and Folder Merger:** bring files from similar folders together.
 - **History:** every copy, move and rename is saved, and can be undone while the files are still there.
