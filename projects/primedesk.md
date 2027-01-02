@@ -14,7 +14,7 @@ PrimeDesk puts your desktop icons into neat groups and adds a dock. Your files s
 - **Dock:** favourites, open windows with live previews, volume, brightness and a clock, on any side of the screen. It comes in eight shapes, and appears when you drag something to it.
 - **Taskbar features in the dock:** the small icons of background programs, network and battery status, and each app's own menu with its tasks and recent files.
 - **Themes:** 27 complete looks, plus your own colours, neon edges, fonts and pictures.
-- **Mouse pointers** in 17 styles, with an optional trail.
+- **Mouse pointers** in 25 styles, including eight in coloured glass, with an optional trail.
 - **Sounds** for the dock and groups, off unless you turn them on.
 - **Start fresh:** reset the layout, and undo the reset if you change your mind.
 - **Safe to remove:** if PrimeDesk hides your icons or taskbar, it brings them back on exit, and after a crash.
